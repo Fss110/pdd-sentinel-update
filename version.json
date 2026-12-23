@@ -1,9 +1,9 @@
 {
-  "ver": "9.27",
-  "tag": "v9.27",
-  "asset": "PDD-Sentinel-v9.27.exe",
-  "size": 50573671,
-  "sha256": "359d727b4c41bb3895b19fe7230822976ff99c86b8ca243db94cc3932f013e55",
-  "ts": 1797658087,
-  "notes": "修复「我的视频」开屏黑屏：改用 canvas 渲染视频帧（canvas 若也全黑自动切回原生 video 再试），专治部分电脑 WebView2 播 mp4 黑屏"
+  "ver": "9.28",
+  "tag": "v9.28",
+  "asset": "PDD-Sentinel-v9.28.exe",
+  "size": 50575212,
+  "sha256": "cd43bb63f8d13228f986cd2ddb28e8f245770b05ae350e33ca090d663d59cfaf",
+  "ts": 1798029458,
+  "notes": "修复系统代理异常时整轮检测超时：凭证校验改直连（不再走系统代理），不再出现 52 个全部未检测/未知"
 }
